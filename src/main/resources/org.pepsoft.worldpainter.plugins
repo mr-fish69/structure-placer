@@ -1,7 +1,0 @@
-{
-  "name": "Structure Placer",
-  "version": "${project.version}",
-  "classes": [
-    "org.structureplacer.StructurePlacerPlugin"
-  ]
-}
